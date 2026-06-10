@@ -1,0 +1,9 @@
+EARNINGS STATEMENT - Northwind Logistics
+Employee: Maria Garcia
+SSN: 412-55-6789
+Pay Period: 03/01/2024 to 03/15/2024
+Gross Pay: $4,250
+Federal Income Tax Withheld: $612
+Net Pay: $3,210
+Direct Deposit Account: 80451239
+Year-to-Date Gross Earnings: $51,800

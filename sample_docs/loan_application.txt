@@ -1,0 +1,11 @@
+UNIFORM RESIDENTIAL LOAN APPLICATION
+Applicant Name: David Okafor
+Social Security Number: 305-22-1187
+Date of Birth: 07/14/1986
+Loan Amount Requested: $325,000
+Property Address: 482 Maple St, Springfield, GA 30144
+Email: david.okafor@example.com   Phone: (404) 555-2310
+Employer: Acme Manufacturing
+Annual Income: $128,000
+Application Date: 02/09/2024
+Loan Type: Conventional 30-year fixed mortgage. Requested term in months: 360.
