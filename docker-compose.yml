@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SAMPLES_PER_CLASS: ${SAMPLES_PER_CLASS:-120}
+      DATA_DIR: /data
+    volumes:
+      - model-data:/data
+
+volumes:
+  model-data:
