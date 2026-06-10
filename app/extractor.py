@@ -62,7 +62,7 @@ class EntityExtractor:
         for name in NAME_LABEL.findall(text):
             add("person_name", name.strip())
 
-        for area, group, serial in SSN_RE.findall(text):
+        for _area, _group, serial in SSN_RE.findall(text):
             add("ssn", f"***-**-{serial}", masked=True)
 
         for acct in ACCOUNT_RE.findall(text):

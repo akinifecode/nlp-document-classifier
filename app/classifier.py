@@ -35,7 +35,7 @@ class DocumentClassifier:
     def is_fitted(self) -> bool:
         return self._pipeline is not None
 
-    def fit(self, texts: list[str], labels: list[str]) -> "DocumentClassifier":
+    def fit(self, texts: list[str], labels: list[str]) -> DocumentClassifier:
         self._pipeline = Pipeline(
             steps=[
                 ("tfidf", TfidfVectorizer(
@@ -63,7 +63,9 @@ class DocumentClassifier:
         order = np.argsort(-proba)
         scores = {self.classes_[i]: round(float(proba[i]), 4) for i in order}
         best = self.classes_[int(order[0])]
-        return Classification(doc_type=best, confidence=round(float(proba[order[0]]), 4), scores=scores)
+        return Classification(
+            doc_type=best, confidence=round(float(proba[order[0]]), 4), scores=scores
+        )
 
     def predict_batch(self, texts: list[str]) -> list[str]:
         return list(self._check().predict(texts))
@@ -76,7 +78,7 @@ class DocumentClassifier:
         joblib.dump({"pipeline": self._check(), "classes": self.classes_}, path)
 
     @classmethod
-    def load(cls, path) -> "DocumentClassifier":
+    def load(cls, path) -> DocumentClassifier:
         blob = joblib.load(path)
         model = cls()
         model._pipeline = blob["pipeline"]
